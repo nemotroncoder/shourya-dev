@@ -1,0 +1,18 @@
+{
+  "version": "1.9.0",
+  "updatedAt": "2026-12-19",
+  "changelog": [
+    "v1.9.0: Installed framer-motion and added staggered spring Hero entrance, layoutId sliding pills on Hero Mode Switcher / Navbar (activeNavPill) / window tabs / Notes sidebar / Timeline steps, mouse-follow 3D perspective tilt on shourya.dev window, pulsing Live glow dot, and whileInView scroll reveals with tactile hover/press physics.",
+    "v1.8.0: Replaced public/resume.pdf with attached real Shourya Mishra Resume PDF and synced Export — resume.pdf preview accurately; upgraded About — about.txt into an interactive Notes window with sidebar tabs; upgraded Now Building sequence card with warm wash and prev/next controls; refined brand dot in Navbar.",
+    "v1.7.0: Upgraded Hero window card into a layered 3-tab interactive macOS Warm Light window (status.ts, live.builds, stack.json) with live pulse dot and copy buttons, added active-section glassmorphic pill Navbar, ScrollReveal animations, tactile press effects, and Now Building 01/03 timeline strip.",
+    "v1.6.0: Added floating pill Navbar with mobile drawer, Hero Mode Switcher (Web & Apps / Games & Tools), Live Developer Status window, windowed editorial cards (About, Projects, Resume), dedicated Resume PDF section with /admin upload/link manager, centered End of Sequence footer, and mobile overflow fixes.",
+    "v1.5.1: Normalized VITE_SUPABASE_URL (stripping quotes and accidental /rest/v1 suffixes) to prevent PostgREST PGRST125 errors, validated dashboard/placeholder values safely, and switched missing-env log to console.warn.",
+    "v1.5.0: Replaced localStorage projects/reviews fallback with direct Supabase reads/writes (projects & reviews tables), visible env/query error banners, and portfolio-images Storage uploads saving public URLs into projects.image_urls.",
+    "v1.4.0: Added warm light-themed About Me section (#about) between Hero and Projects Work Log, plus About link in the public Navbar.",
+    "v1.3.0: Switched entire portfolio and hidden /admin console to clean minimal warm light theme (#FAF7F2 ivory, #FFFFFF cards, #E7E0D6 borders, #1C1917 charcoal text, amber accents).",
+    "v1.2.0: Added direct device image upload with canvas compression (max 1200px, JPEG 0.8) and drag-and-drop alongside URL input in /admin project form.",
+    "v1.1.1: Removed remaining gradients, blurs, and serif flourishes across all modals and /admin for a consistent clean minimal dark UI.",
+    "v1.1.0: Removed fake projects, reviews, and mockup screenshots; added clean image placeholders, minimal dark styling, empty reviews state, and real email/Instagram/Discord contact info.",
+    "v1.0.0: Launched initial Shourya.dev portfolio, Work Log, Reviews, Start a Project modal, and hidden /admin console."
+  ]
+}
