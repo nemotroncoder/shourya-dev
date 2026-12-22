@@ -1,7 +1,8 @@
 {
-  "version": "1.9.0",
-  "updatedAt": "2026-12-19",
+  "version": "1.9.1",
+  "updatedAt": "2026-12-22",
   "changelog": [
+    "v1.9.1: Changed project card and detail modal screenshots from object-cover to object-contain inside clean aspect-video warm neutral containers so full screenshots display without cropping.",
     "v1.9.0: Installed framer-motion and added staggered spring Hero entrance, layoutId sliding pills on Hero Mode Switcher / Navbar (activeNavPill) / window tabs / Notes sidebar / Timeline steps, mouse-follow 3D perspective tilt on shourya.dev window, pulsing Live glow dot, and whileInView scroll reveals with tactile hover/press physics.",
     "v1.8.0: Replaced public/resume.pdf with attached real Shourya Mishra Resume PDF and synced Export — resume.pdf preview accurately; upgraded About — about.txt into an interactive Notes window with sidebar tabs; upgraded Now Building sequence card with warm wash and prev/next controls; refined brand dot in Navbar.",
     "v1.7.0: Upgraded Hero window card into a layered 3-tab interactive macOS Warm Light window (status.ts, live.builds, stack.json) with live pulse dot and copy buttons, added active-section glassmorphic pill Navbar, ScrollReveal animations, tactile press effects, and Now Building 01/03 timeline strip.",

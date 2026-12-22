@@ -84,12 +84,12 @@ export function ProjectDetailModal({
         <div className="p-5 sm:p-7">
           {/* Gallery Viewer */}
           <div className="relative overflow-hidden rounded-xl border border-[#E7E0D6] bg-[#F5F0E8]">
-            <div className="aspect-[16/10] w-full">
+            <div className="flex aspect-video w-full items-center justify-center bg-[#F5F0E8] p-2 sm:p-3">
               <ProjectImage
                 src={currentImage}
                 alt={`${project.title} screenshot ${imageIndex + 1}`}
                 title={project.title}
-                className="h-full w-full object-cover"
+                className="h-full w-full object-contain"
               />
             </div>
 

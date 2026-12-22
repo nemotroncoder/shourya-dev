@@ -103,14 +103,14 @@ export function ProjectsSection({
                         <button
                           type="button"
                           onClick={() => onInspectProject(project)}
-                          className="relative aspect-[4/3] w-full overflow-hidden bg-[#F5F0E8] text-left lg:aspect-auto lg:min-h-[300px]"
+                          className="relative flex aspect-video w-full items-center justify-center overflow-hidden bg-[#F5F0E8] p-2.5 text-left sm:p-4 lg:h-full lg:min-h-[300px]"
                           aria-label={`Open details for ${project.title}`}
                         >
                           <ProjectImage
                             src={project.images[0] || ''}
                             alt={`${project.title} — ${project.subtitle}`}
                             title={project.title}
-                            className="h-full w-full object-cover transition-transform duration-300 hover:scale-[1.03]"
+                            className="h-full w-full object-contain transition-transform duration-300 hover:scale-[1.02]"
                           />
                           {project.images.length > 1 && (
                             <span className="tabular-nums absolute right-3 bottom-3 rounded-md bg-[#1C1917]/80 px-2.5 py-1 text-xs font-medium text-white">
