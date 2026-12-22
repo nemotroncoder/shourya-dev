@@ -38,7 +38,7 @@ export function ProjectsSection({
     <section id="projects" className="scroll-mt-24 py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
-          <div className="overflow-hidden rounded-2xl border border-stone-200/80 bg-white shadow-[0_14px_40px_-18px_rgba(28,25,23,0.1)]">
+          <div className="overflow-clip rounded-2xl border border-stone-200/80 bg-white shadow-[0_14px_40px_-18px_rgba(28,25,23,0.1)]">
             <WindowHeader
               title="Projects — Build & Design"
               rightContent={
@@ -93,34 +93,36 @@ export function ProjectsSection({
                           damping: 26,
                           delay: Math.min(index * 0.06, 0.24),
                         }}
-                        className={`grid overflow-hidden rounded-xl border bg-[#FAF7F2]/50 transition-shadow duration-200 hover:shadow-md lg:grid-cols-2 lg:items-stretch ${
+                        className={`grid gap-4 overflow-x-clip rounded-xl border bg-[#FAF7F2]/50 p-4 transition-shadow duration-200 hover:shadow-md sm:p-5 lg:grid-cols-2 lg:items-start lg:gap-6 lg:p-6 ${
                           isMatch
                             ? 'border-[#D97706]/70 bg-white shadow-sm ring-1 ring-[#D97706]/15'
                             : 'border-[#E7E0D6] hover:border-amber-600/40'
                         }`}
                       >
-                        {/* Left Image Slot / Clean Placeholder */}
-                        <button
-                          type="button"
-                          onClick={() => onInspectProject(project)}
-                          className="relative flex aspect-video w-full items-center justify-center overflow-hidden bg-[#F5F0E8] p-2.5 text-left sm:p-4 lg:h-full lg:min-h-[300px]"
-                          aria-label={`Open details for ${project.title}`}
-                        >
-                          <ProjectImage
-                            src={project.images[0] || ''}
-                            alt={`${project.title} — ${project.subtitle}`}
-                            title={project.title}
-                            className="h-full w-full object-contain transition-transform duration-300 hover:scale-[1.02]"
-                          />
-                          {project.images.length > 1 && (
-                            <span className="tabular-nums absolute right-3 bottom-3 rounded-md bg-[#1C1917]/80 px-2.5 py-1 text-xs font-medium text-white">
-                              +{project.images.length - 1} more
-                            </span>
-                          )}
-                        </button>
+                        {/* Left Top-Aligned Framed Screenshot */}
+                        <div className="w-full self-start rounded-xl border border-[#E7E0D6] bg-[#F5F0E8] p-1.5 shadow-sm lg:sticky lg:top-24 sm:p-2">
+                          <button
+                            type="button"
+                            onClick={() => onInspectProject(project)}
+                            className="relative flex aspect-video w-full items-center justify-center overflow-hidden rounded-lg bg-[#FAF7F2] text-left"
+                            aria-label={`Open details for ${project.title}`}
+                          >
+                            <ProjectImage
+                              src={project.images[0] || ''}
+                              alt={`${project.title} — ${project.subtitle}`}
+                              title={project.title}
+                              className="h-full w-full object-contain transition-transform duration-300 hover:scale-[1.02]"
+                            />
+                            {project.images.length > 1 && (
+                              <span className="tabular-nums absolute right-2.5 bottom-2.5 rounded-md bg-[#1C1917]/80 px-2.5 py-1 text-xs font-medium text-white">
+                                +{project.images.length - 1} more
+                              </span>
+                            )}
+                          </button>
+                        </div>
 
                         {/* Right Details */}
-                        <div className="flex min-w-0 flex-col justify-between p-5 sm:p-7">
+                        <div className="flex min-w-0 flex-col justify-between">
                           <div>
                             <div className="flex flex-wrap items-center gap-2 text-xs font-semibold tracking-[0.1em] text-[#B45309] uppercase">
                               <span className="tabular-nums text-[#78716C]">
@@ -146,7 +148,7 @@ export function ProjectsSection({
                             </h3>
                             <p className="mt-1 text-sm text-[#57534E]">{project.subtitle}</p>
 
-                            <p className="mt-3.5 text-sm leading-relaxed text-[#57534E]">
+                            <p className="mt-3.5 line-clamp-5 text-sm leading-relaxed text-[#57534E]">
                               {project.description}
                             </p>
 
